@@ -5,5 +5,5 @@ pages_build_output_dir = "."
 [[d1_databases]]
 binding = "DB"
 database_name = "kyan-builds-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "f84b44c8-b886-4b2c-abf7-e2522e3b5081"
 migrations_dir = "migrations"
