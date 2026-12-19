@@ -1,6 +1,8 @@
 name = "kyan-builds"
 compatibility_date = "2026-12-17"
-pages_build_output_dir = "."
+
+[assets]
+directory = "."
 
 [[d1_databases]]
 binding = "DB"
